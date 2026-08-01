@@ -1,0 +1,3 @@
+for token_id in range(scores.shape[-1]):
+    token_text = self.tokenizer.decode([token_id]).strip()
+    ...
